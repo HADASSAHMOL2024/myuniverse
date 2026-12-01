@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   Hadassah — An Immersive Portfolio
+  </title>
+<meta content="AI, software engineering and research portfolio of Hadassah Mol Raju" name="description"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="quick-view">
+<canvas aria-hidden="true" id="world">
+</canvas>
+<div class="vignette">
+</div>
+<div class="cinematic-grain">
+</div>
+<header class="header">
+<a class="brand" href="#origin">
+<span class="monogram">
+     H
+    </span>
+    Hadassah.
+   </a>
+<div class="header-controls">
+<label class="sr-only" for="destination">
+     Jump to destination
+    </label>
+<select id="destination"><option value="0">01 — Origin</option><option value="1">02 — Identity</option><option value="2">03 — Projects</option><option value="3">04 — Skills</option><option value="4">05 — Experience</option><option value="5">06 — Education</option><option value="6">07 — Certification</option><option value="7">08 — The Developer’s Lab</option><option value="8">09 — Contact</option></select>
+<a class="resume-link" download="" href="resume.pdf">
+     Resume ↓
+    </a>
+<button id="mode-toggle" type="button">
+     Experience Mode
+    </button>
+</div>
+</header>
+<div aria-hidden="true" id="scroll-track"><div class="scroll-stop" id="stop-0"></div><div class="scroll-stop" id="stop-1"></div><div class="scroll-stop" id="stop-2"></div><div class="scroll-stop" id="stop-3"></div><div class="scroll-stop" id="stop-4"></div><div class="scroll-stop" id="stop-5"></div><div class="scroll-stop" id="stop-6"></div><div class="scroll-stop" id="stop-7"></div><div class="scroll-stop" id="stop-8"></div></div>
+<main id="experience"><section class="scene-panel entrance" data-kind="origin" id="origin">
+<div class="scene-content">
+<p class="eyebrow">
+      01 / ORIGIN
+     </p>
+<h1 class="particle-heading">
+      Portfolio
+     </h1>
+<div class="gold-divider">
+</div>
+<p class="identity">
+      HADASSAH MOL RAJU
+     </p>
+<p class="subtitle">
+      AI / ML ENGINEERING · PYTHON · FULL STACK
+     </p>
+<p class="subtitle">
+      Ideas into intelligence. Code into impact.
+     </p>
+<div class="actions">
+<button data-step="1">
+       Begin the journey ↓
+      </button>
+<a download="" href="resume.pdf">
+       Download resume ↓
+      </a>
+</div>
+</div>
+</section><section class="scene-panel side-panel" data-kind="identity" id="identity">
+<div class="scene-content"><p class="eyebrow identity-caption">AI / ML ENGINEER</p>
+<p class="eyebrow">02 / IDENTITY</p>
+<h2>
+      Driven by curiosity
+     </h2>
+<div class="gold-divider">
+</div>
+<div class="about-grid">
+<div class="about-text">
+<p>
+        I work across AI/ML and software engineering, with hands-on experience building applications and research-oriented systems using Python, PyTorch, Django, Laravel, React and AWS.
+       </p>
+<p>
+        My projects span model compression and mixed-precision quantization, IoT-based monitoring, NLP, data science and full-stack development. I enjoy turning technical ideas into practical software.
+       </p>
+</div>
+<div class="stats">
+<div>
+<strong>
+         M.Tech
+        </strong>
+<span>
+         AI &amp; Software Engineering
+        </span>
+</div>
+<div>
+<strong>
+         AI/ML
+        </strong>
+<span>
+         Deep Learning &amp; Computer Vision
+        </span>
+</div>
+<div>
+<strong>
+         Full Stack
+        </strong>
+<span>
+         Django • Laravel • React
+        </span>
+</div>
+<div>
+<strong>
+         Cloud
+        </strong>
+<span>
+         AWS EC2 • AWS IoT Core
+        </span>
+</div>
+</div>
+</div>
+<div class="actions">
+<a href="https://github.com/HADASSAHMOL2024">
+       GitHub ↗
+      </a>
+<a href="https://linkedin.com/in/hadassah-mol-26525b194">
+       LinkedIn ↗
+      </a>
+</div>
+<img alt="Professional portrait" class="quick-only portrait-preview" src="assets/portrait.png"/></div>
+</section><section class="scene-panel side-panel" data-kind="gallery" id="projects"><div class="scene-content"><p class="eyebrow">03 / PROJECTS</p><h2>Selected Works</h2><div class="gold-divider"></div><p class="gallery-hint">Scroll to discover the next collection.</p><div class="gallery-controls" hidden=""><button aria-label="Previous project" id="project-prev">←</button><span id="project-counter"></span><button aria-label="Next project" id="project-next">→</button><select aria-label="Choose project" id="project-picker"><option value="0">DAABQ — Dynamic Attention-Aware Bit Quantization</option><option value="1">Industrial Visual Anomaly Detection</option><option value="2">Hand Gesture Volume Control</option><option value="3">MediCare — Doctor Appointment Booking</option><option value="4">Promising Stage Craft</option><option value="5">FarmShield</option><option value="6">Language Translator System</option><option value="7">Automatic Question Paper Generation</option><option value="8">Clustering &amp; Classification Analysis</option><option value="9">QR Code Generator</option></select></div><button class="archive-open" id="archive-open" type="button">Explore all 10 projects ↗</button><div id="project-slides"><article class="project-slide" data-title="DAABQ — Dynamic Attention-Aware Bit Quantization"><h3>
+      DAABQ — Dynamic Attention-Aware Bit Quantization
+     </h3><div class="project-content">
+<p>
+       Developed a post-training mixed precision quantization framework using dynamic attention-aware bit allocation to compress deep learning models. Implemented channel-wise importance estimation and adaptive bit-width allocation while maintaining high accuracy.
+      </p>
+<div class="chips">
+<span>
+        Python
+       </span>
+<span>
+        PyTorch
+       </span>
+<span>
+        NumPy
+       </span>
+<span>
+        Deep Learning
+       </span>
+<span>
+        Model Compression
+       </span>
+</div>
+<div class="metrics">
+<div>
+<strong>
+         94.42%
+        </strong>
+<small>
+         ResNet50 accuracy
+        </small>
+</div>
+<div>
+<strong>
+         ~4×
+        </strong>
+<small>
+         Model size reduction
+        </small>
+</div>
+<div>
+<strong>
+         6 / 7 / 8
+        </strong>
+<small>
+         Adaptive bit widths
+        </small>
+</div>
+</div>
+<a class="project-link" href="https://github.com/HADASSAHMOL2024/DAABQ-Model-Compression" rel="noopener noreferrer" target="_blank">
+       Research code ↗
+      </a>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="none" stroke="currentColor">
+<rect height="120" rx="4" width="54" x="35" y="70">
+</rect>
+<path d="M89 130h26">
+</path>
+<rect height="96" rx="4" width="54" x="115" y="82">
+</rect>
+<path d="M169 130h26">
+</path>
+<rect height="72" rx="4" width="54" x="195" y="94">
+</rect>
+<path d="M249 130h26">
+</path>
+<rect height="48" rx="4" width="48" x="275" y="106">
+</rect>
+</g>
+</svg>
+</div></article><article class="project-slide" data-title="Industrial Visual Anomaly Detection"><h3>
+      Industrial Visual Anomaly Detection
+     </h3><div class="project-content">
+<p>
+       Developed an exploratory bottle defect detection system using pretrained ResNet18 features and nearest-neighbour memory-bank scoring. Compared three feature and resolution configurations on the MVTec AD bottle dataset.
+      </p>
+<div class="chips">
+<span>
+        Python
+       </span>
+<span>
+        PyTorch
+       </span>
+<span>
+        ResNet18
+       </span>
+<span>
+        Computer Vision
+       </span>
+<span>
+        MVTec AD
+       </span>
+</div>
+<div class="metrics">
+<div>
+<strong>
+         99.37%
+        </strong>
+<small>
+         ROC-AUC
+        </small>
+</div>
+<div>
+<strong>
+         92.77%
+        </strong>
+<small>
+         Accuracy
+        </small>
+</div>
+<div>
+<strong>
+         95%
+        </strong>
+<small>
+         F1 score
+        </small>
+</div>
+<div>
+<strong>
+         100%
+        </strong>
+<small>
+         Precision
+        </small>
+</div>
+<div>
+<strong>
+         90.48%
+        </strong>
+<small>
+         Recall
+        </small>
+</div>
+<div>
+<strong>
+         418 KiB
+        </strong>
+<small>
+         Feature memory bank
+        </small>
+</div>
+</div>
+<p>
+       Results from the preferred configuration on 83 bottle test images; 57 of 63 defective images detected. Evaluation was limited to this dataset category.
+      </p>
+<a class="project-link" href="https://github.com/HADASSAHMOL2024/Industrial-Visual-Anomaly-Detection" rel="noopener noreferrer" target="_blank">
+       Source code &amp; results ↗
+      </a>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="none" stroke="currentColor" stroke-width="2">
+<rect height="180" rx="8" stroke-opacity=".45" width="290" x="35" y="35">
+</rect>
+<path d="M52 65V52h20M288 52h20v13M52 185v13h20M288 198h20v-13">
+</path>
+<path d="M105 60h30v35l16 18v70q0 10-10 10H99q-10 0-10-10v-70l16-18Z">
+</path>
+<path d="M225 60h30v35l16 18v70q0 10-10 10h-42q-10 0-10-10v-70l16-18Z">
+</path>
+<path d="M58 132h244" opacity=".6" stroke-dasharray="5 6">
+</path>
+<circle cx="120" cy="145" r="16">
+</circle>
+<path d="m111 145 6 6 12-13">
+</path>
+</g>
+<g fill="none" stroke="#79d8ff" stroke-width="2">
+<rect height="35" stroke-dasharray="4 3" width="28" x="232" y="120">
+</rect>
+<path d="m240 125 10 9-8 9 11 7">
+</path>
+</g>
+<g fill="currentColor" font-family="monospace" font-size="10" text-anchor="middle">
+<text x="120" y="208">
+         NORMAL
+        </text>
+<text x="240" y="208">
+         ANOMALY
+        </text>
+</g>
+</svg>
+</div></article><article class="project-slide" data-title="Hand Gesture Volume Control"><h3>
+      Hand Gesture Volume Control
+     </h3><div class="project-content">
+<p>
+       A real-time webcam-based application that recognizes hand gestures to control Windows audio. A closed fist mutes sound and an open palm restores it.
+      </p>
+<div class="chips">
+<span>
+        Python
+       </span>
+<span>
+        OpenCV
+       </span>
+<span>
+        MediaPipe
+       </span>
+<span>
+        Pycaw
+       </span>
+</div>
+<a class="text-link" href="https://github.com/HADASSAHMOL2024/Hand-Gesture-Volume-Control">
+       Source code ↗
+      </a>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="none" stroke="currentColor" stroke-width="2">
+<path d="M130 190L105 140 117 128 145 150 145 65 159 60 165 125 180 43 193 48 191 125 210 61 222 67 215 135 238 92 250 100 238 165 205 200Z">
+</path>
+<path d="M270 85q45 40 0 80M283 70q65 55 0 110">
+</path>
+</g>
+</svg>
+</div></article><article class="project-slide" data-title="MediCare — Doctor Appointment Booking"><h3>
+      MediCare — Doctor Appointment Booking
+     </h3><div class="project-content">
+<p>
+       A Django application with patient registration, doctor profiles, available time slots, appointment booking and administrator approval.
+      </p>
+<div class="chips">
+<span>
+        Python
+       </span>
+<span>
+        Django
+       </span>
+<span>
+        SQLite
+       </span>
+<span>
+        HTML
+       </span>
+<span>
+        CSS
+       </span>
+</div>
+<a class="project-link" href="https://github.com/HADASSAHMOL2024/MediCare-Doctor-Appointment-System" rel="noopener noreferrer" target="_blank">
+       Source code ↗
+      </a>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="none" stroke="currentColor">
+<rect height="165" rx="12" width="200" x="78" y="42">
+</rect>
+<path d="M78 82h200M100 112h155M100 140h155M100 168h155M150 85v108M205 85v108">
+</path>
+<rect fill="currentColor" height="22" opacity=".4" width="48" x="153" y="115">
+</rect>
+</g>
+</svg>
+</div></article><article class="project-slide" data-title="Promising Stage Craft"><h3>
+      Promising Stage Craft
+     </h3><div class="project-content">
+<p>
+       A responsive event services website with a premium black-and-gold identity, animated sections and a video gallery. Originally hosted on Cloudflare with Cloudinary media.
+      </p>
+<div class="chips">
+<span>
+        HTML
+       </span>
+<span>
+        CSS
+       </span>
+<span>
+        JavaScript
+       </span>
+<span>
+        Cloudflare
+       </span>
+<span>
+        Cloudinary
+       </span>
+</div>
+<a class="project-link" href="https://promisingstagecraft.eventplan.workers.dev/" rel="noopener noreferrer" target="_blank">
+       Previous deployment (availability unverified) ↗
+      </a>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="none" stroke="currentColor">
+<path d="M55 200V60L180 25 305 60V200M80 200V82L180 52 280 82V200M110 200V110L180 82 250 110V200">
+</path>
+<path d="M55 200h250M140 200v-55h80v55">
+</path>
+</g>
+</svg>
+</div></article><article class="project-slide" data-title="FarmShield"><h3>
+      FarmShield
+     </h3><div class="project-content">
+<p>
+       IoT-based agricultural storage monitoring system integrating CO₂, temperature and humidity sensors, cloud connectivity, real-time monitoring dashboards and alerts to help reduce crop spoilage.
+      </p>
+<div class="chips">
+<span>
+        ESP32
+       </span>
+<span>
+        Flask
+       </span>
+<span>
+        React
+       </span>
+<span>
+        AWS IoT Core
+       </span>
+<span>
+        MQTT
+       </span>
+</div>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="none" stroke="currentColor">
+<path d="M60 180Q100 100 180 180T300 180M180 180V75M180 125Q125 120 120 75Q175 75 180 125M180 105Q235 100 240 50Q185 50 180 105">
+</path>
+<circle cx="180" cy="120" r="100" stroke-dasharray="4 8">
+</circle>
+</g>
+</svg>
+</div></article><article class="project-slide" data-title="Language Translator System"><h3>
+      Language Translator System
+     </h3><div class="project-content">
+<p>
+       Machine-learning-based language translation system designed for basic natural language processing and translation tasks.
+      </p>
+<div class="chips">
+<span>
+        Python
+       </span>
+<span>
+        Machine Learning
+       </span>
+<span>
+        NLP
+       </span>
+</div>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="none" stroke="currentColor">
+<rect height="80" rx="12" width="125" x="40" y="60">
+</rect>
+<rect height="80" rx="12" width="125" x="195" y="110">
+</rect>
+<path d="M95 155h70l-12-12m12 12-12 12M265 95h-70l12-12m-12 12 12 12">
+</path>
+</g>
+<g fill="currentColor" font-family="monospace" font-size="38">
+<text x="80" y="110">
+         FR
+        </text>
+<text x="235" y="160">
+         EN
+        </text>
+</g>
+</svg>
+</div></article><article class="project-slide" data-title="Automatic Question Paper Generation"><h3>
+      Automatic Question Paper Generation
+     </h3><div class="project-content">
+<p>
+       Desktop application that generates structured question papers automatically using predefined criteria and database-driven question selection.
+      </p>
+<div class="chips">
+<span>
+        Python
+       </span>
+<span>
+        SQLite
+       </span>
+</div>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="none" stroke="currentColor">
+<rect height="180" rx="6" width="130" x="115" y="35">
+</rect>
+<path d="M140 65h80M140 100h80M140 130h80M140 160h80M140 190h48">
+</path>
+</g>
+</svg>
+</div></article><article class="project-slide" data-title="Clustering &amp; Classification Analysis"><h3>
+      Clustering &amp; Classification Analysis
+     </h3><div class="project-content">
+<p>
+       Applied Hierarchical Clustering and Linear Discriminant Analysis to real-world datasets, using preprocessing and feature analysis to improve classification performance.
+      </p>
+<div class="chips">
+<span>
+        Python
+       </span>
+<span>
+        Scikit-learn
+       </span>
+<span>
+        Pandas
+       </span>
+</div>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="currentColor">
+<circle cx="65" cy="55" opacity="0.4" r="4">
+</circle>
+<circle cx="102" cy="78" opacity="0.65" r="4">
+</circle>
+<circle cx="89" cy="101" opacity="0.9" r="4">
+</circle>
+<circle cx="76" cy="69" opacity="0.4" r="4">
+</circle>
+<circle cx="113" cy="92" opacity="0.65" r="4">
+</circle>
+<circle cx="100" cy="60" opacity="0.9" r="4">
+</circle>
+<circle cx="87" cy="83" opacity="0.4" r="4">
+</circle>
+<circle cx="74" cy="106" opacity="0.65" r="4">
+</circle>
+<circle cx="111" cy="74" opacity="0.9" r="4">
+</circle>
+<circle cx="98" cy="97" opacity="0.4" r="4">
+</circle>
+<circle cx="85" cy="65" opacity="0.65" r="4">
+</circle>
+<circle cx="72" cy="88" opacity="0.9" r="4">
+</circle>
+<circle cx="230" cy="55" opacity="0.4" r="4">
+</circle>
+<circle cx="267" cy="78" opacity="0.65" r="4">
+</circle>
+<circle cx="254" cy="101" opacity="0.9" r="4">
+</circle>
+<circle cx="241" cy="69" opacity="0.4" r="4">
+</circle>
+<circle cx="278" cy="92" opacity="0.65" r="4">
+</circle>
+<circle cx="265" cy="60" opacity="0.9" r="4">
+</circle>
+<circle cx="252" cy="83" opacity="0.4" r="4">
+</circle>
+<circle cx="239" cy="106" opacity="0.65" r="4">
+</circle>
+<circle cx="276" cy="74" opacity="0.9" r="4">
+</circle>
+<circle cx="263" cy="97" opacity="0.4" r="4">
+</circle>
+<circle cx="250" cy="65" opacity="0.65" r="4">
+</circle>
+<circle cx="237" cy="88" opacity="0.9" r="4">
+</circle>
+<circle cx="140" cy="145" opacity="0.4" r="4">
+</circle>
+<circle cx="177" cy="168" opacity="0.65" r="4">
+</circle>
+<circle cx="164" cy="191" opacity="0.9" r="4">
+</circle>
+<circle cx="151" cy="159" opacity="0.4" r="4">
+</circle>
+<circle cx="188" cy="182" opacity="0.65" r="4">
+</circle>
+<circle cx="175" cy="150" opacity="0.9" r="4">
+</circle>
+<circle cx="162" cy="173" opacity="0.4" r="4">
+</circle>
+<circle cx="149" cy="196" opacity="0.65" r="4">
+</circle>
+<circle cx="186" cy="164" opacity="0.9" r="4">
+</circle>
+<circle cx="173" cy="187" opacity="0.4" r="4">
+</circle>
+<circle cx="160" cy="155" opacity="0.65" r="4">
+</circle>
+<circle cx="147" cy="178" opacity="0.9" r="4">
+</circle>
+</g>
+<path d="M40 210V30M40 210h280" fill="none" stroke="currentColor">
+</path>
+</svg>
+</div></article><article class="project-slide" data-title="QR Code Generator"><h3>
+      QR Code Generator
+     </h3><div class="project-content">
+<p>
+       Web-based QR Code Generator supporting dynamic user input and real-time QR generation.
+      </p>
+<div class="chips">
+<span>
+        HTML
+       </span>
+<span>
+        CSS
+       </span>
+<span>
+        JavaScript
+       </span>
+<span>
+        Python
+       </span>
+</div>
+</div><div class="quick-art">
+<svg viewbox="0 0 360 250">
+<g fill="currentColor">
+<rect height="8" width="8" x="110" y="55">
+</rect>
+<rect height="8" width="8" x="110" y="105">
+</rect>
+<rect height="8" width="8" x="110" y="115">
+</rect>
+<rect height="8" width="8" x="110" y="125">
+</rect>
+<rect height="8" width="8" x="110" y="175">
+</rect>
+<rect height="8" width="8" x="110" y="185">
+</rect>
+<rect height="8" width="8" x="130" y="65">
+</rect>
+<rect height="8" width="8" x="130" y="75">
+</rect>
+<rect height="8" width="8" x="130" y="85">
+</rect>
+<rect height="8" width="8" x="130" y="135">
+</rect>
+<rect height="8" width="8" x="130" y="145">
+</rect>
+<rect height="8" width="8" x="130" y="155">
+</rect>
+<rect height="8" width="8" x="140" y="55">
+</rect>
+<rect height="8" width="8" x="140" y="85">
+</rect>
+<rect height="8" width="8" x="140" y="115">
+</rect>
+<rect height="8" width="8" x="140" y="125">
+</rect>
+<rect height="8" width="8" x="140" y="155">
+</rect>
+<rect height="8" width="8" x="140" y="185">
+</rect>
+<rect height="8" width="8" x="150" y="65">
+</rect>
+<rect height="8" width="8" x="150" y="85">
+</rect>
+<rect height="8" width="8" x="150" y="115">
+</rect>
+<rect height="8" width="8" x="150" y="135">
+</rect>
+<rect height="8" width="8" x="150" y="155">
+</rect>
+<rect height="8" width="8" x="150" y="185">
+</rect>
+<rect height="8" width="8" x="160" y="55">
+</rect>
+<rect height="8" width="8" x="160" y="75">
+</rect>
+<rect height="8" width="8" x="160" y="105">
+</rect>
+<rect height="8" width="8" x="160" y="125">
+</rect>
+<rect height="8" width="8" x="160" y="145">
+</rect>
+<rect height="8" width="8" x="160" y="175">
+</rect>
+<rect height="8" width="8" x="170" y="65">
+</rect>
+<rect height="8" width="8" x="170" y="75">
+</rect>
+<rect height="8" width="8" x="170" y="105">
+</rect>
+<rect height="8" width="8" x="170" y="135">
+</rect>
+<rect height="8" width="8" x="170" y="145">
+</rect>
+<rect height="8" width="8" x="170" y="175">
+</rect>
+<rect height="8" width="8" x="180" y="55">
+</rect>
+<rect height="8" width="8" x="180" y="105">
+</rect>
+<rect height="8" width="8" x="180" y="115">
+</rect>
+<rect height="8" width="8" x="180" y="125">
+</rect>
+<rect height="8" width="8" x="180" y="175">
+</rect>
+<rect height="8" width="8" x="180" y="185">
+</rect>
+<rect height="8" width="8" x="200" y="65">
+</rect>
+<rect height="8" width="8" x="200" y="75">
+</rect>
+<rect height="8" width="8" x="200" y="85">
+</rect>
+<rect height="8" width="8" x="200" y="135">
+</rect>
+<rect height="8" width="8" x="200" y="145">
+</rect>
+<rect height="8" width="8" x="200" y="155">
+</rect>
+<rect height="8" width="8" x="210" y="55">
+</rect>
+<rect height="8" width="8" x="210" y="85">
+</rect>
+<rect height="8" width="8" x="210" y="115">
+</rect>
+<rect height="8" width="8" x="210" y="125">
+</rect>
+<rect height="8" width="8" x="210" y="155">
+</rect>
+<rect height="8" width="8" x="210" y="185">
+</rect>
+<rect height="8" width="8" x="220" y="65">
+</rect>
+<rect height="8" width="8" x="220" y="85">
+</rect>
+<rect height="8" width="8" x="220" y="115">
+</rect>
+<rect height="8" width="8" x="220" y="135">
+</rect>
+<rect height="8" width="8" x="220" y="155">
+</rect>
+<rect height="8" width="8" x="220" y="185">
+</rect>
+<rect height="8" width="8" x="230" y="55">
+</rect>
+<rect height="8" width="8" x="230" y="75">
+</rect>
+<rect height="8" width="8" x="230" y="105">
+</rect>
+<rect height="8" width="8" x="230" y="125">
+</rect>
+<rect height="8" width="8" x="230" y="145">
+</rect>
+<rect height="8" width="8" x="230" y="175">
+</rect>
+<rect height="8" width="8" x="240" y="65">
+</rect>
+<rect height="8" width="8" x="240" y="75">
+</rect>
+<rect height="8" width="8" x="240" y="105">
+</rect>
+<rect height="8" width="8" x="240" y="135">
+</rect>
+<rect height="8" width="8" x="240" y="145">
+</rect>
+<rect height="8" width="8" x="240" y="175">
+</rect>
+</g>
+</svg>
+</div></article></div></div></section><section class="scene-panel side-panel" data-kind="skills" id="skills">
+<div class="scene-content">
+<p class="eyebrow">04 / SKILLS</p>
+<h2>
+      The constellation
+     </h2>
+<div class="gold-divider">
+</div>
+<div class="skills-grid">
+<div class="skill-card">
+<b>
+        Languages
+       </b>
+<p>
+        Python · JavaScript · PHP · C
+       </p>
+</div>
+<div class="skill-card">
+<b>
+        AI / ML
+       </b>
+<p>
+        Machine Learning · Deep Learning · Computer Vision · NLP
+       </p>
+</div>
+<div class="skill-card">
+<b>
+        Frameworks
+       </b>
+<p>
+        PyTorch · Django · Laravel · React.js
+       </p>
+</div>
+<div class="skill-card">
+<b>
+        Data
+       </b>
+<p>
+        NumPy · Pandas · Scikit-learn · MySQL · SQLite
+       </p>
+</div>
+<div class="skill-card">
+<b>
+        Cloud &amp; IoT
+       </b>
+<p>
+        AWS EC2 · AWS IoT Core · MQTT · ESP32
+       </p>
+</div>
+<div class="skill-card">
+<b>
+        Engineering
+       </b>
+<p>
+        REST APIs · Git · GitHub · Jira · Figma · SDLC
+       </p>
+</div>
+</div>
+</div>
+</section><section class="scene-panel side-panel" data-kind="experience" id="work-experience"><div class="scene-content"><p class="eyebrow">05 / EXPERIENCE</p><h2>The passage</h2><div class="gold-divider"></div><article class="milestone"><h3>
+      Junior R&amp;D Engineer
+     </h3><div class="timeline-item">
+<span class="date">
+       May 2025 — Aug 2025
+      </span>
+<div>
+<p class="company">
+        SMACON Technologies
+       </p>
+<p>
+        Developed modules for a Laravel-based canteen management system; researched biometric fingerprint authentication; explored Microsoft Power Automate, Planner, SharePoint and Teams for workflow automation; and collaborated on testing, debugging, documentation and Git-based version control.
+       </p>
+</div>
+</div></article><article class="milestone"><h3>
+      Full Stack Development Trainee
+     </h3><div class="timeline-item">
+<span class="date">
+       Dec 2021 — Apr 2022
+      </span>
+<div>
+<p class="company">
+        DevTown
+       </p>
+<p>
+        Developed responsive web applications using HTML, CSS, JavaScript, Python and Django, while building mini full-stack projects with REST APIs and database integration.
+       </p>
+</div>
+</div></article></div></section><section class="scene-panel side-panel" data-kind="education" id="education"><div class="scene-content"><p class="eyebrow">06 / EDUCATION</p><h2>Origins of knowledge</h2><div class="gold-divider"></div><article class="milestone"><h3>
+      M.Tech in Computer Science
+     </h3><div class="edu-card">
+<span>
+       2024 — 2026
+      </span>
+<p>
+       Artificial Intelligence &amp; Software Engineering
+      </p>
+<b>
+       CUSAT · CGPA 7.76
+      </b>
+</div></article><article class="milestone"><h3>
+      B.Tech in Computer Science
+     </h3><div class="edu-card">
+<span>
+       2019 — 2024
+      </span>
+<p>
+       Computer Science Engineering
+      </p>
+<b>
+       Thejus Engineering College · CGPA 6.80
+      </b>
+</div></article></div></section><section class="scene-panel side-panel" data-kind="certification" id="certifications"><div class="scene-content"><p class="eyebrow">07 / CERTIFICATION</p><h2>Credentials</h2><div class="gold-divider"></div><article class="milestone"><h3>
+      Python Programming with Django
+     </h3><div class="edu-card">
+<span>
+       8-Month Professional Certification Program
+      </span>
+<p>
+       Python, Django, HTML, CSS, JavaScript, MySQL, REST APIs, authentication and deployment.
+      </p>
+<b>Certification Credentials</b>
+<p>
+    Entri Software Pvt. Ltd.<br>
+    Illinois Tech, US<br>
+    National Skill Development Corporation (NSDC)
+</p>
+</div></article></div></section><section class="scene-panel side-panel" data-kind="lab" id="lab">
+<div class="scene-content">
+<p class="eyebrow">08 / THE DEVELOPER’S LAB</p>
+<h2>
+      Smaller AI, Same Intelligence?
+     </h2>
+<div class="gold-divider">
+</div>
+<p>
+      My biweekly technical newsletter exploring AI, software engineering and practical technology experiments.
+     </p>
+<p>
+      Edition 001 — model compression and mixed-precision quantization.
+     </p>
+<a class="text-link" href="https://www.linkedin.com/in/hadassah-mol-26525b194">
+      Find the newsletter on LinkedIn ↗
+     </a>
+<img alt="Edition 001 newsletter cover" class="quick-only asset-preview" src="assets/newsletter.png"/></div>
+</section><section class="scene-panel side-panel" data-kind="moon" id="contact">
+<div class="scene-content">
+<p class="eyebrow">09 / CONTACT</p>
+<h2>
+      Let’s connect
+     </h2>
+<div class="gold-divider">
+</div>
+<div class="contact-box">
+<p>
+       I'm open to opportunities involving AI/ML, Python development, R&amp;D and full-stack software development.
+      </p>
+<a class="btn primary" href="mailto:molhadassah@gmail.com">
+       molhadassah@gmail.com ↗
+      </a>
+<div class="contact-links">
+<a href="tel:+919037479476">
+        +91 9037479476
+       </a>
+<a href="https://github.com/HADASSAHMOL2024" rel="noopener noreferrer" target="_blank">
+        GitHub ↗
+       </a>
+<a href="https://linkedin.com/in/hadassah-mol-26525b194" rel="noopener noreferrer" target="_blank">
+        LinkedIn ↗
+       </a>
+</div>
+</div>
+<p>
+      © 2026 Hadassah Mol Raju
+     </p>
+</div>
+</section></main>
+<nav aria-label="Journey navigation" class="scene-nav" hidden="">
+</nav>
+<footer class="hud">
+<div class="scene-status">
+<span class="status-dot">
+</span>
+<span id="scene-name">
+     01 — ORIGIN
+    </span>
+</div>
+<div class="progress-track">
+<div id="progress-fill">
+</div>
+</div>
+<span id="progress-number">
+    00%
+   </span>
+</footer>
+<script src="script.js" type="module">
+</script>
+<dialog id="archive"><div class="archive-header"><h2>Project archive</h2><button id="archive-close">Close ×</button></div><div id="archive-list"></div></dialog></body>
+</html>
